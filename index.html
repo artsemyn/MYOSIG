@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myosig - Smart Wearable Rehabilitation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="phone-container">
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <span>9:41</span>
+            <div style="display: flex; gap: 5px;">
+                <span>📶</span>
+                <span>📡</span>
+                <span>🔋</span>
+            </div>
+        </div>
+
+        <!-- Page 1: Beranda -->
+        <div id="beranda" class="page active">
+            <div class="header">
+                <div class="greeting">
+                    👋 Hello!
+                </div>
+                <div class="user-name">
+                    <span>Budi Santoso</span>
+                    <div class="profile-pic">BS</div>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <span style="color: #D1D5DB; margin-right: 10px;">🔍</span>
+                <input type="text" placeholder="Search menu...">
+                <span style="color: #D1D5DB; margin-left: 10px;">⚙️</span>
+            </div>
+
+            <div class="section-title">Services</div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏃</div>
+                    <div class="service-label">Exercise</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <div class="service-label">Statistics</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💪</div>
+                    <div class="service-label">Program</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <div class="service-label">Target</div>
+                </div>
+            </div>
+
+            <div class="promo-card">
+                <div class="promo-text">
+                    <h3>Optimal<br>Stroke Rehabilitation</h3>
+                    <p>Movement monitoring with IMU-EMG sensors for more effective recovery</p>
+                </div>
+                <div class="promo-image">🧘‍♂️</div>
+            </div>
+
+            <div class="section-title">Last Session</div>
+            <div class="timeline-item" style="margin: 0 25px 20px;">
+                <div class="timeline-date">📅 Today, 08:30</div>
+                <div class="timeline-title">Right Hand Exercise</div>
+                <div class="timeline-stats">
+                    <div class="timeline-stat">
+                        <div class="timeline-stat-value">45</div>
+                        <div class="timeline-stat-label">Minutes</div>
+                    </div>
+                    <div class="timeline-stat">
+                        <div class="timeline-stat-value">85%</div>
+                        <div class="timeline-stat-label">Accuracy</div>
+                    </div>
+                    <div class="timeline-stat">
+                        <div class="timeline-stat-value">120</div>
+                        <div class="timeline-stat-label">Reps</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 2: History -->
+        <div id="history" class="page">
+            <div class="header">
+                <div class="user-name">
+                    <span>Exercise History</span>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <span style="color: #D1D5DB; margin-right: 10px;">🔍</span>
+                <input type="text" placeholder="Search history...">
+            </div>
+
+            <div class="history-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">📅 November 9, 2025, 08:30</div>
+                    <div class="timeline-title">Right Hand Exercise</div>
+                    <div class="timeline-stats">
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">45</div>
+                            <div class="timeline-stat-label">Minutes</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">85%</div>
+                            <div class="timeline-stat-label">Accuracy</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">120</div>
+                            <div class="timeline-stat-label">Reps</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">📅 November 8, 2025, 09:00</div>
+                    <div class="timeline-title">Left Hand Exercise</div>
+                    <div class="timeline-stats">
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">40</div>
+                            <div class="timeline-stat-label">Minutes</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">78%</div>
+                            <div class="timeline-stat-label">Accuracy</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">95</div>
+                            <div class="timeline-stat-label">Reps</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">📅 November 7, 2025, 14:30</div>
+                    <div class="timeline-title">Flexion Movement Exercise</div>
+                    <div class="timeline-stats">
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">35</div>
+                            <div class="timeline-stat-label">Minutes</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">92%</div>
+                            <div class="timeline-stat-label">Accuracy</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">110</div>
+                            <div class="timeline-stat-label">Reps</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">📅 November 6, 2025, 10:15</div>
+                    <div class="timeline-title">Extension Exercise</div>
+                    <div class="timeline-stats">
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">50</div>
+                            <div class="timeline-stat-label">Minutes</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">88%</div>
+                            <div class="timeline-stat-label">Accuracy</div>
+                        </div>
+                        <div class="timeline-stat">
+                            <div class="timeline-stat-value">130</div>
+                            <div class="timeline-stat-label">Reps</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 3: Perangkat -->
+        <div id="perangkat" class="page">
+            <div class="header">
+                <div class="user-name">
+                    <span>Devices</span>
+                </div>
+            </div>
+
+            <div class="device-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="font-size: 18px; color: #374151; font-weight: 600;">Right Hand IMU Sensor</h3>
+                    <div class="menu-dots">⋮</div>
+                </div>
+                <div class="device-status">
+                    <div class="status-dot"></div>
+                    <span style="color: #22C55E; font-weight: 500; font-size: 14px;">Connected</span>
+                </div>
+                <div class="device-info">
+                    <div class="device-detail">
+                        <div class="device-detail-label">Battery</div>
+                        <div class="device-detail-value">85%</div>
+                    </div>
+                    <div class="device-detail">
+                        <div class="device-detail-label">Signal</div>
+                        <div class="device-detail-value">Strong</div>
+                    </div>
+                    <div class="device-detail">
+                        <div class="device-detail-label">Status</div>
+                        <div class="device-detail-value">Active</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="device-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="font-size: 18px; color: #374151; font-weight: 600;">Right Hand EMG Sensor</h3>
+                    <div class="menu-dots">⋮</div>
+                </div>
+                <div class="device-status">
+                    <div class="status-dot"></div>
+                    <span style="color: #22C55E; font-weight: 500; font-size: 14px;">Connected</span>
+                </div>
+                <div class="device-info">
+                    <div class="device-detail">
+                        <div class="device-detail-label">Battery</div>
+                        <div class="device-detail-value">92%</div>
+                    </div>
+                    <div class="device-detail">
+                        <div class="device-detail-label">Signal</div>
+                        <div class="device-detail-value">Strong</div>
+                    </div>
+                    <div class="device-detail">
+                        <div class="device-detail-label">Status</div>
+                        <div class="device-detail-value">Active</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="device-card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                    <h3 style="font-size: 18px; color: #374151; font-weight: 600;">Left Hand IMU Sensor</h3>
+                    <div class="menu-dots">⋮</div>
+                </div>
+                <div class="device-status">
+                    <div class="status-dot offline"></div>
+                    <span style="color: #EF4444; font-weight: 500; font-size: 14px;">Disconnected</span>
+                </div>
+                <div class="device-info">
+                    <div class="device-detail">
+                        <div class="device-detail-label">Battery</div>
+                        <div class="device-detail-value">--</div>
+                    </div>
+                    <div class="device-detail">
+                        <div class="device-detail-label">Signal</div>
+                        <div class="device-detail-value">--</div>
+                    </div>
+                    <div class="device-detail">
+                        <div class="device-detail-label">Status</div>
+                        <div class="device-detail-value">Offline</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="padding: 0 25px;">
+                <button class="btn-primary">➕ Add New Device</button>
+            </div>
+        </div>
+
+        <!-- Page 4: Monitoring -->
+        <div id="monitoring" class="page">
+            <div class="header">
+                <div class="user-name">
+                    <span>Monitoring</span>
+                    <div class="menu-dots">⋮</div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card-large">
+                    <div class="stat-label">EMG Activity</div>
+                    <div>
+                        <span class="stat-value">245</span>
+                        <span class="stat-unit">μV</span>
+                    </div>
+                    <div class="stat-graph">
+                        <svg width="100" height="60" viewBox="0 0 100 60">
+                            <polyline class="wave-line" points="0,40 20,20 40,45 60,15 80,35 100,25"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="stats-row">
+                    <div class="stat-card-small blood">
+                        <div class="menu-dots">⋮</div>
+                        <div class="stat-label">🔴 Flexion Angle</div>
+                        <div>
+                            <span class="stat-value">45</span>
+                            <span class="stat-unit">°</span>
+                        </div>
+                    </div>
+                    <div class="stat-card-small weight">
+                        <div class="menu-dots">⋮</div>
+                        <div class="stat-label">💪 Strength</div>
+                        <div>
+                            <span class="stat-value">72</span>
+                            <span class="stat-unit">%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-title">Real-time Charts</div>
+
+            <div class="monitoring-chart">
+                <div class="chart-header">
+                    <div class="chart-title">EMG Activity</div>
+                    <div class="time-selector">
+                        <button class="time-btn active">1 Min</button>
+                        <button class="time-btn">5 Min</button>
+                        <button class="time-btn">30 Min</button>
+                    </div>
+                </div>
+                <div class="chart-placeholder">
+                    <svg width="100%" height="200" viewBox="0 0 400 200">
+                        <polyline class="chart-wave-line" points="0,100 40,80 80,120 120,60 160,110 200,70 240,130 280,90 320,115 360,85 400,105"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="monitoring-chart">
+                <div class="chart-header">
+                    <div class="chart-title">Movement Angle (IMU)</div>
+                    <div class="time-selector">
+                        <button class="time-btn active">1 Min</button>
+                        <button class="time-btn">5 Min</button>
+                        <button class="time-btn">30 Min</button>
+                    </div>
+                </div>
+                <div class="chart-placeholder">
+                    <svg width="100%" height="200" viewBox="0 0 400 200">
+                        <polyline class="chart-wave-line" points="0,150 40,140 80,120 120,110 160,90 200,85 240,95 280,105 320,115 360,125 400,120"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Page 5: Account -->
+        <div id="akun" class="page">
+            <div class="profile-section">
+                <div class="profile-header">
+                    <div class="profile-avatar">BS</div>
+                    <div class="profile-name">Budi Santoso</div>
+                    <div class="profile-email">budi.santoso@email.com</div>
+                </div>
+
+                <div class="menu-list">
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <div class="menu-item-icon" style="background: linear-gradient(135deg, #DBEAFE, #93C5FD);">
+                                👤
+                            </div>
+                            <div class="menu-item-text">My Profile</div>
+                        </div>
+                        <span style="color: #9CA3AF;">›</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <div class="menu-item-icon" style="background: linear-gradient(135deg, #FED7AA, #FB923C);">
+                                📋
+                            </div>
+                            <div class="menu-item-text">Medical History</div>
+                        </div>
+                        <span style="color: #9CA3AF;">›</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <div class="menu-item-icon" style="background: linear-gradient(135deg, #D9F99D, #84CC16);">
+                                🎯
+                            </div>
+                            <div class="menu-item-text">Goals & Programs</div>
+                        </div>
+                        <span style="color: #9CA3AF;">›</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <div class="menu-item-icon" style="background: linear-gradient(135deg, #E9D5FF, #C084FC);">
+                                ⚙️
+                            </div>
+                            <div class="menu-item-text">Settings</div>
+                        </div>
+                        <span style="color: #9CA3AF;">›</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <div class="menu-item-icon" style="background: linear-gradient(135deg, #FED7D7, #F87171);">
+                                ❓
+                            </div>
+                            <div class="menu-item-text">Help & Support</div>
+                        </div>
+                        <span style="color: #9CA3AF;">›</span>
+                    </div>
+
+                    <div class="menu-item">
+                        <div class="menu-item-content">
+                            <div class="menu-item-icon" style="background: linear-gradient(135deg, #FEE2E2, #DC2626);">
+                                🚪
+                            </div>
+                            <div class="menu-item-text">Logout</div>
+                        </div>
+                        <span style="color: #9CA3AF;">›</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item active" onclick="changePage('beranda')">
+                <div class="nav-icon">🏠</div>
+                <div class="nav-label">Home</div>
+            </div>
+            <div class="nav-item" onclick="changePage('history')">
+                <div class="nav-icon">📅</div>
+                <div class="nav-label">History</div>
+            </div>
+            <div class="nav-item" onclick="changePage('perangkat')">
+                <div class="nav-icon">📱</div>
+                <div class="nav-label">Devices</div>
+            </div>
+            <div class="nav-item" onclick="changePage('monitoring')">
+                <div class="nav-icon">📊</div>
+                <div class="nav-label">Monitor</div>
+            </div>
+            <div class="nav-item" onclick="changePage('akun')">
+                <div class="nav-icon">👤</div>
+                <div class="nav-label">Account</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
